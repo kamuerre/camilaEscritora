@@ -113,6 +113,13 @@ const escritosArray = [
     contenido: `<p>Un día con solo dieciséis<br>conocí al pibe que más me hizo reír.<br>Era actor o algo así,<br>todavía no decido:<br>si persona o personaje<br>o a alguien parecido.</p><p>Ahí va Braianman<br>por la galaxia<br>con su capa de telón de escenario<br>y su barba por tres focos iluminada.<br>Ahí va y siempre se cruza<br>con mi mirada<br>que día a día<br>lo mira enamorada.</p><p>Hizo en su habitación un teatro,<br>cansado de actuar<br>ahora se calza el vestuario.<br>Sale la persona más personaje,<br>pasea en vestido o pasea en traje,<br>prefiere la bici a montar en carruajes.</p><p>Recorre el centro porteño,<br>asiste a todas las fiestas under.<br>Busca dientes como los míos<br>sonriéndole en alguna butaca al viejo Uner.</p><p>Ese hombre que duerme abajo<br>de esas ropas y de esos trapos<br>que lo cubren días y noches,<br>que lo ocultan de la vida.</p>`
   },
   {
+    "id": "despedida",
+    "titulo": "Despedida",
+    "categoria": "Poemas / Relatos cortos",
+    "fecha": "Noviembre 2026",
+    "contenido": "<p>Me puedo dar por vencida, y eso no me molesta.<br>Me angustia tu mirada tan fría, y tus palabras me asustan.<br>Quisiera que te quedaras y juntos buscáramos la manera,<br>pero me agota que entre nosotros siempre pongas una barrera.</p><p>Lo único que yo quería era poder cuidarte;<br>lo único que vos hiciste fue, día a día, alejarme.<br>Lamento que este sea el final de la historia,<br>lamento que pareciera que se te borró la memoria.</p><p>Cuando recuerdes y pienses qué fue lo que pasó,<br>espero que valores algo de lo que tuvimos los dos.<br>Que recuerdes mi llanto y mi mano tendida<br>para volver a intentarlo y curar las heridas.</p><p>Te perdono el dolor, te perdono el daño,<br>pero ya no puedo vivir inmersa en este engaño.</p><p>Fuiste mi primer amor verdadero,<br>con el que soñé crecer y llegar hasta viejos.</p><p>Hoy me despido de vos con todo el dolor del mundo;<br>quisiera que fuera distinto,<br>pero no pudiste comprender el amor<br>ni lo necesario para seguir el camino juntos.</p>"
+  },
+  {
     id: "dia-uno",
     titulo: "Día uno",
     categoria: "Poemas / Relatos cortos",
