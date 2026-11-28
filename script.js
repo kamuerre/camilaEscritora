@@ -105,6 +105,13 @@ const escritosArray = [
     fecha: "Recopilación personal",
     contenido: `<p>Y acá estás vos, poniendo cientos de palabras en mi boca.<br>Expresando esa locura que hoy siente mi corazón.<br>El mar de confusiones que furiosas rompen en las costas de mi memoria.<br>El dolor es exacto, es puntual, es sistemático:<br>me recuerda constantemente que ahí está, y que ahí va a estar.<br>Que puede irse y volver a su antojo,<br>que con una punzada, con solo una, puede derribarme otra vez.</p><p>Y vos, vos seguís ahí, poniendo palabras en mi boca,<br>enturbiando mi mar con más confusión.<br>Y yo, yo acá, pensando si aún tengo que amarte,<br>y sintiendo que ya no puedo más de amor.<br>Me descubro una vez más destruida,<br>tratando de renacer desde lo más vergonzoso de mi ser,<br>desde lo más profundo de mi propia humillación.<br>Queriendo las respuestas a esas preguntas que todavía no originé,<br>pero queriéndolas con tal ansiedad que ya no puedo pensar en otra cosa.</p><p>Y de pronto de nuevo estás vos, poniendo respuestas en mi boca,<br>respuestas que no necesito, respuestas que no responden,<br>respuestas sin preguntas, pero que te dejan complacido.<br>Y ahí, recién ahí, comenzás a amarme:<br>cuando el mar de la confusión obliga a mi boca a repetir aquello que tanto querés escuchar,<br>las respuestas que me hacen infeliz.</p><p>Y yo cada vez más vacía, vulnerable, ausente,<br>cada vez más sucia y más corrompida,<br>pensando si alguna vez la tempestad que me atormenta va a parar.<br>Si ese mar lleno de nostalgia del ayer,<br>ese ayer que no es feliz, pero que uno añora,<br>va a ahogar esas penas que lo alimentan,<br>para por fin sentirme mecida hasta dormirme en sus aguas bañadas de olvido y perdón.</p><p>Y si el viento me deja en la orilla,<br>y si por fin puedo encontrar el rumbo,<br>¿cuáles van a ser las palabras que vas a poner en mi boca?</p>`
   },
+   {
+    "id": "despedida",
+    "titulo": "Despedida",
+    "categoria": "Poemas / Relatos cortos",
+    "fecha": "Noviembre 2026",
+    "contenido": "<p>Me puedo dar por vencida, y eso no me molesta.<br>Me angustia tu mirada tan fría, y tus palabras me asustan.<br>Quisiera que te quedaras y juntos buscáramos la manera,<br>pero me agota que entre nosotros siempre pongas una barrera.</p><p>Lo único que yo quería era poder cuidarte;<br>lo único que vos hiciste fue, día a día, alejarme.<br>Lamento que este sea el final de la historia,<br>lamento que pareciera que se te borró la memoria.</p><p>Cuando recuerdes y pienses qué fue lo que pasó,<br>espero que valores algo de lo que tuvimos los dos.<br>Que recuerdes mi llanto y mi mano tendida<br>para volver a intentarlo y curar las heridas.</p><p>Te perdono el dolor, te perdono el daño,<br>pero ya no puedo vivir inmersa en este engaño.</p><p>Fuiste mi primer amor verdadero,<br>con el que soñé crecer y llegar hasta viejos.</p><p>Hoy me despido de vos con todo el dolor del mundo;<br>quisiera que fuera distinto,<br>pero no pudiste comprender el amor<br>ni lo necesario para seguir el camino juntos.</p>"
+  },
   {
     id: "de-uner",
     titulo: "De Uner",
@@ -112,13 +119,7 @@ const escritosArray = [
     fecha: "Recopilación personal",
     contenido: `<p>Un día con solo dieciséis<br>conocí al pibe que más me hizo reír.<br>Era actor o algo así,<br>todavía no decido:<br>si persona o personaje<br>o a alguien parecido.</p><p>Ahí va Braianman<br>por la galaxia<br>con su capa de telón de escenario<br>y su barba por tres focos iluminada.<br>Ahí va y siempre se cruza<br>con mi mirada<br>que día a día<br>lo mira enamorada.</p><p>Hizo en su habitación un teatro,<br>cansado de actuar<br>ahora se calza el vestuario.<br>Sale la persona más personaje,<br>pasea en vestido o pasea en traje,<br>prefiere la bici a montar en carruajes.</p><p>Recorre el centro porteño,<br>asiste a todas las fiestas under.<br>Busca dientes como los míos<br>sonriéndole en alguna butaca al viejo Uner.</p><p>Ese hombre que duerme abajo<br>de esas ropas y de esos trapos<br>que lo cubren días y noches,<br>que lo ocultan de la vida.</p>`
   },
-  {
-    "id": "despedida",
-    "titulo": "Despedida",
-    "categoria": "Poemas / Relatos cortos",
-    "fecha": "Noviembre 2026",
-    "contenido": "<p>Me puedo dar por vencida, y eso no me molesta.<br>Me angustia tu mirada tan fría, y tus palabras me asustan.<br>Quisiera que te quedaras y juntos buscáramos la manera,<br>pero me agota que entre nosotros siempre pongas una barrera.</p><p>Lo único que yo quería era poder cuidarte;<br>lo único que vos hiciste fue, día a día, alejarme.<br>Lamento que este sea el final de la historia,<br>lamento que pareciera que se te borró la memoria.</p><p>Cuando recuerdes y pienses qué fue lo que pasó,<br>espero que valores algo de lo que tuvimos los dos.<br>Que recuerdes mi llanto y mi mano tendida<br>para volver a intentarlo y curar las heridas.</p><p>Te perdono el dolor, te perdono el daño,<br>pero ya no puedo vivir inmersa en este engaño.</p><p>Fuiste mi primer amor verdadero,<br>con el que soñé crecer y llegar hasta viejos.</p><p>Hoy me despido de vos con todo el dolor del mundo;<br>quisiera que fuera distinto,<br>pero no pudiste comprender el amor<br>ni lo necesario para seguir el camino juntos.</p>"
-  },
+ 
   {
     id: "dia-uno",
     titulo: "Día uno",
